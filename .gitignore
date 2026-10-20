@@ -1,0 +1,12 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# inbox: keep the folder, ignore the actual lead data dropped into it
+inbox/*
+!inbox/.gitkeep

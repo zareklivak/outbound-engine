@@ -1,0 +1,6 @@
+supabase>=2.4.0
+python-dotenv>=1.0.1
+requests>=2.31.0
+
+# dev tool, not needed to run the pipeline -- `python -m ruff check .`
+ruff>=0.6.0
