@@ -4,6 +4,8 @@ The cold-email system behind **[Junipr](https://junipr.info)**, an AI phone agen
 
 Built and run in production for real campaigns (Supabase + Instantly + Slack + Claude, dashboard on Vercel).
 
+> **Why there's one commit:** this was developed in a private repo and published here as a clean snapshot. The working history stayed private.
+
 ---
 
 ## What it does
